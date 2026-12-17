@@ -1,0 +1,13 @@
+Spec Line,Requirement Category,Brand-Neutral Specification Field,Minimum / Target Requirement,Bidder Compliance (Yes/No),Written Evidence / Notes
+1,Cleaning geometry,Scrubbing or cleaning path width (cm),State net brush/pad width in cm and side-brush reach,,"Confirm wet scrubbing vs dry vacuuming capability explicitly"
+2,Tank capacity,Clean solution and dirty recovery tank volume (L),State litres per tank and estimated area cleaned per refill,,"Separate auto-drain workstation capacity from manual refill loop"
+3,Loaded shift endurance,Continuous scrubbing runtime and recharge time (h),State battery chemistry (LiFePO4 vs lead acid) and realistic loaded hours,,"Lab runtime often drops under full tank load and heavy soiling"
+4,Corridor fit,Minimum straight passage and aisle turnaround width (cm),Measure narrowest ward corridor around parked beds and carts,,"Require live loaded demo past obstacles before acceptance"
+5,Acoustic limits,Maximum sound pressure level during ward shifts dB(A),Confirm decibel output in evening/quiet cleaning mode,,"Essential for inpatient wards and night shifts near patient rooms"
+6,Safety certification,Machinery and AMR standard conformity,Confirm written compliance with IEC 63327 / ISO 3691-4 or CSA C22.2 No. 336-17,,"Require certificate reference number on dealer bid sheet"
+7,IT and offline mode,Operation without clinical hospital network access,Confirm local SLAM/LiDAR operation without cloud Wi-Fi or local network mode options,,"Avoid tying critical shifts to clinical Wi-Fi downtime"
+8,Infection control,Tool-free squeegee and recovery tank sanitation access,Confirm smooth tank interior and wash-down points without tools,,"State replacement schedule for blades, hoses and filters"
+9,Dock infrastructure,Power, clean water supply and floor drain requirements,Specify voltage, tap pressure, drain diameter and footprint,,"Confirm utility room feasibility before station delivery"
+10,Service SLA,Local technician response window and loaner policy,Compare Gold vs Silver 36- or 60-month repair coverage and parts warehouse location,,"Require guaranteed response clock and loaner terms in writing"
+11,Consumables and chemistry,Approved detergents, pads, brushes and exclusions,List annual consumables estimate and excluded wear items,,"Separate Year 1 inclusions from Year 2 to 5 operating costs"
+12,Commercial contract,Tax/VAT basis, minimum term and exit/relocation rights,Separate hardware, dock, software subscription, installation and early settlement math,,"Confirm break or site-transfer clause if FM contract ends early"
