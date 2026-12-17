@@ -1,0 +1,12 @@
+Stage,Check,Responsible party,Required evidence,Cost or exclusion,Status,Due date
+Survey,Record lift brand and controller version for each bank,Hotel engineering,Equipment schedule,,Open,
+Interface,Confirm compatibility and approvals for each controller,Lift contractor,Written compatibility decision,,Open,
+Module,Price the interface per car or bank and any recurring licence,Robot supplier,Module list and fee basis,,Open,
+Installation,Agree labour and access windows and inspection charges,Lift contractor,Itemized installation scope,,Open,
+Network,Check coverage at lobby and lift landings,Hotel IT,Route coverage record,,Open,
+Mapping,Name each served floor and price remapping,Robot supplier,Map register and change fees,,Open,
+Guest access,Agree room notification and secure handover,Hotel operations,Guest workflow signoff,,Open,
+Trial,Dispatch from lobby to a guest floor and return to dock,Hotel operations,Timed route and intervention log,,Open,
+Exceptions,Demonstrate the approved fallback for a busy lift or failed handover,Robot supplier,Exception log and escalation contact,,Open,
+Support,Separate after hours callback and restoration targets,Service provider,Signed SLA and escalation fees,,Open,
+Acceptance,Record unresolved faults and retest before signoff,Hotel engineering,Signed trial record and remedies,,Open,

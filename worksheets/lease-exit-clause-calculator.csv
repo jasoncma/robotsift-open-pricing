@@ -1,0 +1,16 @@
+Item,Value,Instructions
+Currency,GBP,Use the same currency and tax basis for all amounts
+Monthly rent,945,Replace with your quoted rate for the chosen term
+Equipment term in months,60,Use whole months
+Site contract in months,24,Assume both contracts start together
+Installation,1500,Enter once
+Annual consumables,500,Example excludes detergent
+Total scheduled rent,=B3*B4,Flat monthly rate
+Illustrated subtotal,=B8+B6+B7*B4/12,Assumes proportional consumables and excludes VAT
+Months remaining at site end,=(B4-B5)*(B4>B5),Zero if the site outlasts the equipment term
+Remaining scheduled payments,=B10*B3,Not a cancellation fee
+Written settlement amount,,Leave blank until confirmed and enter zero only if waived
+Additional return costs,,Exclude charges already included in settlement
+Confirmed exit cost,"=IF(COUNT(B12:B13)=2,SUM(B12:B13),""Unknown"")",Never add scheduled payments again
+Notice deadline,,Copy from signed terms
+Clause reference,,Record the applicable page and any transfer right

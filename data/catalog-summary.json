@@ -1,0 +1,1482 @@
+{
+  "dataset": "RobotSift Open Commercial Robot Pricing & Specifications Dataset",
+  "source": "https://robotsift.com",
+  "license": "CC-BY-4.0",
+  "review_window": {
+    "start": "2026-12-12",
+    "end": "2026-12-16"
+  },
+  "totals": {
+    "models": 82,
+    "regional_listings": 162,
+    "markets": 17,
+    "head_to_head_comparisons": 21
+  },
+  "models": [
+    {
+      "id": "bella",
+      "name": "PUDU BellaBot Pro",
+      "brand": "PUDU",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": 40,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-bellabot-pro",
+      "regional_listing_count": 7,
+      "markets": [
+        "AE",
+        "AU",
+        "BR",
+        "GB",
+        "JP",
+        "PT",
+        "ZA"
+      ]
+    },
+    {
+      "id": "t300",
+      "name": "PUDU T300",
+      "brand": "PUDU",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": 60,
+      "rated_payload_kg": 300,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-t300",
+      "regional_listing_count": 2,
+      "markets": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "id": "qrevo",
+      "name": "Roborock Qrevo Curv",
+      "brand": "Roborock",
+      "category": "Consumer",
+      "task": "Floor care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-roborock-qrevo-curv",
+      "regional_listing_count": 2,
+      "markets": [
+        "US",
+        "ZA"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "PUDU CC1 Pro",
+      "brand": "PUDU",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-cc1-pro",
+      "regional_listing_count": 6,
+      "markets": [
+        "AE",
+        "DE",
+        "ES",
+        "PT",
+        "ZA"
+      ]
+    },
+    {
+      "id": "keen",
+      "name": "KEENON DINERBOT T10",
+      "brand": "KEENON",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 59,
+      "rated_payload_kg": 40,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-dinerbot-t10",
+      "regional_listing_count": 5,
+      "markets": [
+        "CA",
+        "DE",
+        "IN",
+        "SA"
+      ]
+    },
+    {
+      "id": "mir600",
+      "name": "MiR600",
+      "brand": "MiR",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 600,
+      "origin_country": "DK",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-mir600",
+      "regional_listing_count": 3,
+      "markets": [
+        "GB",
+        "PL",
+        "US"
+      ]
+    },
+    {
+      "id": "s20",
+      "name": "Roborock Saros 20",
+      "brand": "Roborock",
+      "category": "Consumer",
+      "task": "Floor care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-roborock-saros-20",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "c30",
+      "name": "KEENON Kleenbot C30",
+      "brand": "KEENON",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-kleenbot-c30",
+      "regional_listing_count": 4,
+      "markets": [
+        "CA",
+        "DE",
+        "EU",
+        "PT"
+      ]
+    },
+    {
+      "id": "butler",
+      "name": "KEENON BUTLERBOT W3",
+      "brand": "KEENON",
+      "category": "Hospitality",
+      "task": "Room service",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": 20,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-butlerbot-w3",
+      "regional_listing_count": 3,
+      "markets": [
+        "AE",
+        "CA",
+        "DE"
+      ]
+    },
+    {
+      "id": "mir250",
+      "name": "MiR250",
+      "brand": "MiR",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 250,
+      "origin_country": "DK",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-mir250",
+      "regional_listing_count": 3,
+      "markets": [
+        "GB",
+        "PL",
+        "US"
+      ]
+    },
+    {
+      "id": "ecov",
+      "name": "ECOVACS DEEBOT X8 Pro Omni",
+      "brand": "ECOVACS",
+      "category": "Consumer",
+      "task": "Floor care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-ecovacs-deebot-x8-pro-omni",
+      "regional_listing_count": 3,
+      "markets": [
+        "AU",
+        "US"
+      ]
+    },
+    {
+      "id": "mt1",
+      "name": "PUDU MT1",
+      "brand": "PUDU",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 75,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-mt1",
+      "regional_listing_count": 2,
+      "markets": [
+        "ES",
+        "PT"
+      ]
+    },
+    {
+      "id": "flash",
+      "name": "PUDU FlashBot Max",
+      "brand": "PUDU",
+      "category": "Hospitality",
+      "task": "Room service",
+      "minimum_passage_cm": 60,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-flashbot-max",
+      "regional_listing_count": 4,
+      "markets": [
+        "AE",
+        "GB",
+        "ZA"
+      ]
+    },
+    {
+      "id": "mir1350",
+      "name": "MiR1350",
+      "brand": "MiR",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 1350,
+      "origin_country": "DK",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-mir1350",
+      "regional_listing_count": 3,
+      "markets": [
+        "GB",
+        "PL",
+        "US"
+      ]
+    },
+    {
+      "id": "dr2",
+      "name": "Dreame X50 Ultra",
+      "brand": "Dreame",
+      "category": "Consumer",
+      "task": "Floor care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-dreame-x50-ultra",
+      "regional_listing_count": 2,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "ph",
+      "name": "Gausium Phantas",
+      "brand": "Gausium",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-gausium-phantas",
+      "regional_listing_count": 4,
+      "markets": [
+        "DE",
+        "GB",
+        "SA",
+        "US"
+      ]
+    },
+    {
+      "id": "servi",
+      "name": "Bear Robotics Servi Plus",
+      "brand": "Bear Robotics",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": 40,
+      "origin_country": "US",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-bear-robotics-servi-plus",
+      "regional_listing_count": 3,
+      "markets": [
+        "CA",
+        "SA",
+        "US"
+      ]
+    },
+    {
+      "id": "s300",
+      "name": "KEENON S300",
+      "brand": "KEENON",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 300,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-s300",
+      "regional_listing_count": 2,
+      "markets": [
+        "CA",
+        "DE"
+      ]
+    },
+    {
+      "id": "ukmow",
+      "name": "Husqvarna Automower 310 Mark II",
+      "brand": "Husqvarna",
+      "category": "Consumer",
+      "task": "Lawn care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "SE",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-husqvarna-automower-310-mark-ii",
+      "regional_listing_count": 1,
+      "markets": [
+        "GB"
+      ]
+    },
+    {
+      "id": "c40",
+      "name": "KEENON Kleenbot C40",
+      "brand": "KEENON",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-kleenbot-c40",
+      "regional_listing_count": 6,
+      "markets": [
+        "AE",
+        "CA",
+        "DE",
+        "EU",
+        "GB",
+        "SA"
+      ]
+    },
+    {
+      "id": "t9",
+      "name": "KEENON DINERBOT T9",
+      "brand": "KEENON",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": 40,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-dinerbot-t9",
+      "regional_listing_count": 4,
+      "markets": [
+        "CA",
+        "DE",
+        "JP"
+      ]
+    },
+    {
+      "id": "ot100",
+      "name": "OTTO 100",
+      "brand": "OTTO",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 150,
+      "origin_country": "CA",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-otto-100",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "lawn",
+      "name": "Mammotion LUBA mini AWD 800",
+      "brand": "Mammotion",
+      "category": "Consumer",
+      "task": "Lawn care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-mammotion-luba-mini-awd-800",
+      "regional_listing_count": 1,
+      "markets": [
+        "GB"
+      ]
+    },
+    {
+      "id": "cc1",
+      "name": "PUDU CC1",
+      "brand": "PUDU",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-cc1",
+      "regional_listing_count": 4,
+      "markets": [
+        "AE",
+        "DE",
+        "ES",
+        "SA"
+      ]
+    },
+    {
+      "id": "pudu2",
+      "name": "PUDU PuduBot 2",
+      "brand": "PUDU",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 80,
+      "rated_payload_kg": 40,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-pudubot-2",
+      "regional_listing_count": 2,
+      "markets": [
+        "GB",
+        "JP"
+      ]
+    },
+    {
+      "id": "ot15",
+      "name": "OTTO 1500",
+      "brand": "OTTO",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 1900,
+      "origin_country": "CA",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-otto-1500",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "pool",
+      "name": "Maytronics Dolphin Nautilus CC Plus",
+      "brand": "Maytronics",
+      "category": "Consumer",
+      "task": "Pool care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "IL",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-maytronics-dolphin-nautilus-cc-plus",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "s50",
+      "name": "Gausium Scrubber 50",
+      "brand": "Gausium",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 80,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-gausium-scrubber-50",
+      "regional_listing_count": 4,
+      "markets": [
+        "DE",
+        "SA",
+        "US"
+      ]
+    },
+    {
+      "id": "hdd",
+      "name": "KEENON S100",
+      "brand": "KEENON",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": 90,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-s100",
+      "regional_listing_count": 3,
+      "markets": [
+        "AU",
+        "CA",
+        "DE"
+      ]
+    },
+    {
+      "id": "pool2",
+      "name": "Maytronics Dolphin Liberty 300",
+      "brand": "Maytronics",
+      "category": "Consumer",
+      "task": "Pool care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "IL",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-maytronics-dolphin-liberty-300",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "pool3",
+      "name": "Aiper Scuba S1",
+      "brand": "Aiper",
+      "category": "Consumer",
+      "task": "Pool care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-aiper-scuba-s1",
+      "regional_listing_count": 2,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "window",
+      "name": "ECOVACS WINBOT W2 Pro Omni",
+      "brand": "ECOVACS",
+      "category": "Consumer",
+      "task": "Windows",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-ecovacs-winbot-w2-pro-omni",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "pet",
+      "name": "Whisker Litter-Robot 4",
+      "brand": "Whisker",
+      "category": "Consumer",
+      "task": "Pet care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-whisker-litter-robot-4",
+      "regional_listing_count": 1,
+      "markets": [
+        "EU"
+      ]
+    },
+    {
+      "id": "yunji-up",
+      "name": "Yunji UP",
+      "brand": "Yunji Technology",
+      "category": "Hospitality",
+      "task": "Room service",
+      "minimum_passage_cm": 55,
+      "rated_payload_kg": 20,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-yunji-up",
+      "regional_listing_count": 3,
+      "markets": [
+        "CN",
+        "EU",
+        "US"
+      ]
+    },
+    {
+      "id": "luckibot-pro",
+      "name": "OrionStar LuckiBot Pro",
+      "brand": "OrionStar",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": 40,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-orionstar-luckibot-pro",
+      "regional_listing_count": 3,
+      "markets": [
+        "CN",
+        "DE"
+      ]
+    },
+    {
+      "id": "relay2",
+      "name": "Relay Robotics Relay2",
+      "brand": "Relay Robotics",
+      "category": "Hospitality",
+      "task": "Room service",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-relay-robotics-relay2",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "ecovacs-m1",
+      "name": "ECOVACS DEEBOT PRO M1",
+      "brand": "ECOVACS",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 85,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-ecovacs-deebot-pro-m1",
+      "regional_listing_count": 3,
+      "markets": [
+        "CN",
+        "DE",
+        "EU"
+      ]
+    },
+    {
+      "id": "lionsbot-r3",
+      "name": "LionsBot R3 Scrub",
+      "brand": "LionsBot",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": null,
+      "origin_country": "SG",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-lionsbot-r3-scrub",
+      "regional_listing_count": 4,
+      "markets": [
+        "AU",
+        "EU",
+        "LT",
+        "US"
+      ]
+    },
+    {
+      "id": "avidbots-neo2w",
+      "name": "Avidbots Neo 2W",
+      "brand": "Avidbots",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CA",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-avidbots-neo-2w",
+      "regional_listing_count": 2,
+      "markets": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "id": "softbank-whiz",
+      "name": "SoftBank Robotics Whiz",
+      "brand": "SoftBank Robotics",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": null,
+      "origin_country": "JP",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-softbank-robotics-whiz",
+      "regional_listing_count": 3,
+      "markets": [
+        "EU",
+        "GB",
+        "US"
+      ]
+    },
+    {
+      "id": "geekplus-p800",
+      "name": "Geek+ P800",
+      "brand": "Geek+",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": 120,
+      "rated_payload_kg": 1000,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-geekplus-p800",
+      "regional_listing_count": 2,
+      "markets": [
+        "CN",
+        "US"
+      ]
+    },
+    {
+      "id": "locus-origin",
+      "name": "Locus Robotics Locus Origin",
+      "brand": "Locus Robotics",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": 90,
+      "rated_payload_kg": 36,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-locus-robotics-locus-origin",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "unitree-b2",
+      "name": "Unitree B2",
+      "brand": "Unitree",
+      "category": "Inspection & Humanoids",
+      "task": "Industrial inspection",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": 40,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-unitree-b2",
+      "regional_listing_count": 4,
+      "markets": [
+        "CN",
+        "ES",
+        "EU",
+        "PT"
+      ]
+    },
+    {
+      "id": "deeprobotics-x30",
+      "name": "DEEP Robotics X30",
+      "brand": "DEEP Robotics",
+      "category": "Inspection & Humanoids",
+      "task": "Industrial inspection",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": 20,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-deep-robotics-x30",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "spot",
+      "name": "Boston Dynamics Spot",
+      "brand": "Boston Dynamics",
+      "category": "Inspection & Humanoids",
+      "task": "Industrial inspection",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": 14,
+      "origin_country": "US",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Integrator / Fleet",
+      "url": "https://robotsift.com/robot-boston-dynamics-spot",
+      "regional_listing_count": 2,
+      "markets": [
+        "EU",
+        "US"
+      ]
+    },
+    {
+      "id": "unitree-g1",
+      "name": "Unitree G1",
+      "brand": "Unitree",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-unitree-g1",
+      "regional_listing_count": 2,
+      "markets": [
+        "CN",
+        "PT"
+      ]
+    },
+    {
+      "id": "agibot-a2",
+      "name": "AGIBOT A2",
+      "brand": "AGIBOT",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 80,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-agibot-a2",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "agility-digit",
+      "name": "Agility Robotics Digit",
+      "brand": "Agility Robotics",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 90,
+      "rated_payload_kg": 16,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-agility-robotics-digit",
+      "regional_listing_count": 2,
+      "markets": [
+        "EU",
+        "US"
+      ]
+    },
+    {
+      "id": "figure-02",
+      "name": "Figure AI Figure 02",
+      "brand": "Figure AI",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 75,
+      "rated_payload_kg": 20,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-figure-02",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "1x-neo",
+      "name": "1X Technologies NEO",
+      "brand": "1X Technologies",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": 25,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-1x-neo",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "apptronik-apollo",
+      "name": "Apptronik Apollo",
+      "brand": "Apptronik",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 75,
+      "rated_payload_kg": 25,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-apptronik-apollo",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "anybotics-anymal",
+      "name": "ANYbotics ANYmal",
+      "brand": "ANYbotics",
+      "category": "Inspection & Humanoids",
+      "task": "Industrial inspection",
+      "minimum_passage_cm": 70,
+      "rated_payload_kg": 10,
+      "origin_country": "CH",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-anybotics-anymal",
+      "regional_listing_count": 2,
+      "markets": [
+        "EU",
+        "US"
+      ]
+    },
+    {
+      "id": "serve-gen3",
+      "name": "Serve Robotics Gen 3",
+      "brand": "Serve Robotics",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": 85,
+      "rated_payload_kg": 23,
+      "origin_country": "US",
+      "company_backing": "Public",
+      "deployment_stage": "Fleet",
+      "url": "https://robotsift.com/robot-serve-gen3",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "exotec-skypod",
+      "name": "Exotec Skypod",
+      "brand": "Exotec",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": 95,
+      "rated_payload_kg": 30,
+      "origin_country": "FR",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-exotec-skypod",
+      "regional_listing_count": 2,
+      "markets": [
+        "EU",
+        "US"
+      ]
+    },
+    {
+      "id": "ubtech-walker-s1",
+      "name": "UBTECH Walker S1",
+      "brand": "UBTECH Robotics",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 75,
+      "rated_payload_kg": 15,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-ubtech-walker-s1",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "fourier-gr2",
+      "name": "Fourier GR-2",
+      "brand": "Fourier Intelligence",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 75,
+      "rated_payload_kg": 6,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-fourier-gr2",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "galbot-g1",
+      "name": "Galbot G1",
+      "brand": "Galbot",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 80,
+      "rated_payload_kg": 10,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-galbot-g1",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "engineai-pm01",
+      "name": "EngineAI PM01",
+      "brand": "EngineAI",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 65,
+      "rated_payload_kg": 2,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-engineai-pm01",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "booster-t1",
+      "name": "Booster Robotics T1",
+      "brand": "Booster Robotics",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 60,
+      "rated_payload_kg": 3,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-booster-t1",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "galaxea-r1",
+      "name": "Galaxea AI R1",
+      "brand": "Galaxea AI",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": 75,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-galaxea-r1",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "tesla-optimus",
+      "name": "Tesla Optimus",
+      "brand": "Tesla",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "Public",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-tesla-optimus",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "boston-dynamics-atlas",
+      "name": "Boston Dynamics Atlas",
+      "brand": "Boston Dynamics",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 30,
+      "origin_country": "US",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-boston-dynamics-atlas",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "figure-03",
+      "name": "Figure AI Figure 03",
+      "brand": "Figure AI",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 20,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-figure-03",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "sunday-memo",
+      "name": "Sunday Robotics Memo",
+      "brand": "Sunday Robotics",
+      "category": "Consumer",
+      "task": "Home assistance",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-sunday-memo",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "xpeng-iron",
+      "name": "XPENG IRON",
+      "brand": "XPENG",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Announced / Pre-production",
+      "url": "https://robotsift.com/robot-xpeng-iron",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "unitree-h2",
+      "name": "Unitree H2",
+      "brand": "Unitree",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-unitree-h2",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "neura-4ne1",
+      "name": "NEURA Robotics 4NE1 Gen 4",
+      "brand": "NEURA Robotics",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "DE",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-neura-4ne1",
+      "regional_listing_count": 1,
+      "markets": [
+        "DE"
+      ]
+    },
+    {
+      "id": "ubtech-walker-s2",
+      "name": "UBTECH Walker S2",
+      "brand": "UBTECH",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 15,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-ubtech-walker-s2",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "limx-oli-edu",
+      "name": "LimX Dynamics Oli EDU",
+      "brand": "LimX Dynamics",
+      "category": "Inspection & Humanoids",
+      "task": "Humanoid",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Pilot / Dev kit",
+      "url": "https://robotsift.com/robot-limx-oli-edu",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "karcher-kira-b50",
+      "name": "Kärcher KIRA B 50",
+      "brand": "Kärcher",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "DE",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-karcher-kira-b50",
+      "regional_listing_count": 1,
+      "markets": [
+        "GB"
+      ]
+    },
+    {
+      "id": "tennant-t7amr",
+      "name": "Tennant T7AMR",
+      "brand": "Tennant",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 121.9,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-tennant-t7amr",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "tennant-t16amr",
+      "name": "Tennant T16AMR",
+      "brand": "Tennant",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 145,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-tennant-t16amr",
+      "regional_listing_count": 1,
+      "markets": [
+        "EU"
+      ]
+    },
+    {
+      "id": "cleanfix-ra660-navi-m",
+      "name": "Cleanfix RA660 Navi M",
+      "brand": "Cleanfix",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CH",
+      "company_backing": "Corporate-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-cleanfix-ra660-navi-m",
+      "regional_listing_count": 1,
+      "markets": [
+        "EU"
+      ]
+    },
+    {
+      "id": "gausium-omnie",
+      "name": "Gausium Omnie",
+      "brand": "Gausium",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": 80,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-gausium-omnie",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "gausium-beetle",
+      "name": "Gausium Beetle",
+      "brand": "Gausium",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-gausium-beetle",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "keenon-kleenbot-c55",
+      "name": "KEENON KLEENBOT C55",
+      "brand": "KEENON",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-keenon-kleenbot-c55",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "pudu-kettybot-pro",
+      "name": "PUDU KettyBot Pro",
+      "brand": "PUDU",
+      "category": "Hospitality",
+      "task": "Dining",
+      "minimum_passage_cm": 52,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-pudu-kettybot-pro",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "cenobots-l50",
+      "name": "CenoBots L50",
+      "brand": "CenoBots",
+      "category": "Commercial cleaning",
+      "task": "Floor cleaning",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-cenobots-l50",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "richtech-scorpion",
+      "name": "Richtech Robotics Scorpion",
+      "brand": "Richtech Robotics",
+      "category": "Hospitality",
+      "task": "Beverage service",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "US",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-richtech-scorpion",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "unitree-go2",
+      "name": "Unitree Go2",
+      "brand": "Unitree",
+      "category": "Inspection & Humanoids",
+      "task": "Industrial inspection",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": 7,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-unitree-go2",
+      "regional_listing_count": 1,
+      "markets": [
+        "CN"
+      ]
+    },
+    {
+      "id": "roborock-saros-z70",
+      "name": "Roborock Saros Z70",
+      "brand": "Roborock",
+      "category": "Consumer",
+      "task": "Floor care",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "CN",
+      "company_backing": "Public",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-roborock-saros-z70",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    },
+    {
+      "id": "starship-delivery-robot",
+      "name": "Starship Technologies Delivery Robot, e-model",
+      "brand": "Starship Technologies",
+      "category": "Logistics",
+      "task": "Materials",
+      "minimum_passage_cm": null,
+      "rated_payload_kg": null,
+      "origin_country": "EE",
+      "company_backing": "VC-backed",
+      "deployment_stage": "Production",
+      "url": "https://robotsift.com/robot-starship-delivery-robot",
+      "regional_listing_count": 1,
+      "markets": [
+        "US"
+      ]
+    }
+  ]
+}
