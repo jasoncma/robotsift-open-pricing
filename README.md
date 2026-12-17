@@ -42,6 +42,7 @@ Every figure below comes directly from published manufacturer specs, dated selle
 
 - **Calculators:** [Scrubber ROI & Payback Calculator](https://robotsift.com/scrubber-roi-calculator) | [Lease Exit Cost Calculator](https://robotsift.com/scrubber-lease-cost) | [Hotel Lift Integration Cost](https://robotsift.com/hotel-robot-lift-cost) | [Side-by-Side Offer Comparison](https://robotsift.com/quotes)
 - **EMEA Buying Guides:** [UK Cleaning Robots](https://robotsift.com/commercial-cleaning-robots-uk) | [UAE Cleaning Robots](https://robotsift.com/cleaning-robots-uae) | [UAE Hotel Delivery](https://robotsift.com/hotel-delivery-robots-uae) | [Saudi Arabia Sourcing](https://robotsift.com/cleaning-robots-saudi-arabia) | [Germany Prices](https://robotsift.com/cleaning-robots-germany) | [Portugal Prices](https://robotsift.com/cleaning-robots-portugal)
+- **Vertical Buyer Guides:** [Hospital Cleaning Robots](https://robotsift.com/hospital-cleaning-robots) | [Warehouse & Factory AMRs](https://robotsift.com/warehouse-amr-buyers-guide) | [Mall & Airport Scrubbers](https://robotsift.com/mall-airport-cleaning-robots)
 - **For Dealers & OEMs:** [Submit or claim your local listing (Free)](https://robotsift.com/partners) | [Commercial Independence Charter](https://robotsift.com/how-we-make-money)
 - **Machine-Readable Endpoints:** [`llms.txt`](https://robotsift.com/llms.txt) | [`llms-full.txt`](https://robotsift.com/llms-full.txt) | [`openapi.json`](https://robotsift.com/openapi.json)
 
